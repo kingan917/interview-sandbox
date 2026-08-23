@@ -1,0 +1,10 @@
+{
+  "name": "interview-sandbox",
+  "version": "0.1.0",
+  "description": "Small sandbox for walking through a git + PR workflow",
+  "main": "src/greet.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
